@@ -28,7 +28,7 @@ export const siteConfig: SiteConfig = {
 export const GITHUB_REPO_URL = 'https://github.com/VellocLabs/velloc-bootstrap';
 export const GITHUB_ORG_URL = 'https://github.com/VellocLabs';
 /** Site-relative beta installer path (same-origin, not a direct GitHub URL). */
-export const BETA_DOWNLOAD_URL = '/download/VellocSetup-beta.exe';
+export const BETA_DOWNLOAD_URL = '/client-download/VellocSetup-beta.exe';
 
 /** Interpolate `{name}` placeholders in a catalog value. */
 export function interpolate(template: string, vars: Record<string, string | number>): string {
@@ -64,7 +64,7 @@ export const navigationConfig: Record<Lang, NavigationConfig> = {
       { label: 'GitHub', href: GITHUB_REPO_URL, external: true },
     ],
     ctaText: 'Download',
-    ctaHref: '/download/VellocSetup.exe',
+    ctaHref: '/client-download/VellocSetup.exe',
     languageLabel: 'Language',
   },
   zh: {
@@ -75,7 +75,7 @@ export const navigationConfig: Record<Lang, NavigationConfig> = {
       { label: 'GitHub', href: GITHUB_REPO_URL, external: true },
     ],
     ctaText: '下载',
-    ctaHref: '/download/VellocSetup.exe',
+    ctaHref: '/client-download/VellocSetup.exe',
     languageLabel: '切换语言',
   },
   es: {
@@ -86,7 +86,7 @@ export const navigationConfig: Record<Lang, NavigationConfig> = {
       { label: 'GitHub', href: GITHUB_REPO_URL, external: true },
     ],
     ctaText: 'Descargar',
-    ctaHref: '/download/VellocSetup.exe',
+    ctaHref: '/client-download/VellocSetup.exe',
     languageLabel: 'Idioma',
   },
   fr: {
@@ -97,7 +97,7 @@ export const navigationConfig: Record<Lang, NavigationConfig> = {
       { label: 'GitHub', href: GITHUB_REPO_URL, external: true },
     ],
     ctaText: 'Télécharger',
-    ctaHref: '/download/VellocSetup.exe',
+    ctaHref: '/client-download/VellocSetup.exe',
     languageLabel: 'Langue',
   },
   de: {
@@ -108,7 +108,7 @@ export const navigationConfig: Record<Lang, NavigationConfig> = {
       { label: 'GitHub', href: GITHUB_REPO_URL, external: true },
     ],
     ctaText: 'Herunterladen',
-    ctaHref: '/download/VellocSetup.exe',
+    ctaHref: '/client-download/VellocSetup.exe',
     languageLabel: 'Sprache',
   },
   ja: {
@@ -119,7 +119,7 @@ export const navigationConfig: Record<Lang, NavigationConfig> = {
       { label: 'GitHub', href: GITHUB_REPO_URL, external: true },
     ],
     ctaText: 'ダウンロード',
-    ctaHref: '/download/VellocSetup.exe',
+    ctaHref: '/client-download/VellocSetup.exe',
     languageLabel: '言語',
   },
   ko: {
@@ -130,7 +130,7 @@ export const navigationConfig: Record<Lang, NavigationConfig> = {
       { label: 'GitHub', href: GITHUB_REPO_URL, external: true },
     ],
     ctaText: '다운로드',
-    ctaHref: '/download/VellocSetup.exe',
+    ctaHref: '/client-download/VellocSetup.exe',
     languageLabel: '언어',
   },
   bn: {
@@ -141,7 +141,7 @@ export const navigationConfig: Record<Lang, NavigationConfig> = {
       { label: 'GitHub', href: GITHUB_REPO_URL, external: true },
     ],
     ctaText: 'ডাউনলোড',
-    ctaHref: '/download/VellocSetup.exe',
+    ctaHref: '/client-download/VellocSetup.exe',
     languageLabel: 'ভাষা',
   },
   hi: {
@@ -152,7 +152,7 @@ export const navigationConfig: Record<Lang, NavigationConfig> = {
       { label: 'GitHub', href: GITHUB_REPO_URL, external: true },
     ],
     ctaText: 'डाउनलोड करें',
-    ctaHref: '/download/VellocSetup.exe',
+    ctaHref: '/client-download/VellocSetup.exe',
     languageLabel: 'भाषा',
   },
   pt: {
@@ -163,7 +163,7 @@ export const navigationConfig: Record<Lang, NavigationConfig> = {
       { label: 'GitHub', href: GITHUB_REPO_URL, external: true },
     ],
     ctaText: 'Baixar',
-    ctaHref: '/download/VellocSetup.exe',
+    ctaHref: '/client-download/VellocSetup.exe',
     languageLabel: 'Idioma',
   },
   ru: {
@@ -174,7 +174,7 @@ export const navigationConfig: Record<Lang, NavigationConfig> = {
       { label: 'GitHub', href: GITHUB_REPO_URL, external: true },
     ],
     ctaText: 'Скачать',
-    ctaHref: '/download/VellocSetup.exe',
+    ctaHref: '/client-download/VellocSetup.exe',
     languageLabel: 'Язык',
   },
 };
@@ -218,7 +218,7 @@ export const heroConfig: Record<Lang, HeroConfig> = {
       'Velloc is ready from the first launch, with a familiar AI coding experience and sensible defaults.',
       'Start with one API key. Customize models, agents, memory, and extensions only when your project calls for more control.',
     ],
-    primaryCta: { text: 'Download for Windows', href: '/download/VellocSetup.exe' },
+    primaryCta: { text: 'Download for Windows', href: '/client-download/VellocSetup.exe' },
     secondaryCta: { text: 'GitHub', href: GITHUB_REPO_URL },
     versionTemplate: 'v{version} · SHA-256',
     copiedText: 'Copied',
@@ -241,7 +241,7 @@ export const heroConfig: Record<Lang, HeroConfig> = {
       'Velloc 开箱即用，首次启动即可进入熟悉的 AI 编程工作流，无需复杂配置。',
       '只需一个 API Key 即可开始。需要更强大的能力时，再根据项目需求定制模型、Agent、记忆和扩展。',
     ],
-    primaryCta: { text: '下载 Windows 版', href: '/download/VellocSetup.exe' },
+    primaryCta: { text: '下载 Windows 版', href: '/client-download/VellocSetup.exe' },
     secondaryCta: { text: 'GitHub', href: GITHUB_REPO_URL },
     versionTemplate: 'v{version} · SHA-256',
     copiedText: '已复制',
@@ -264,7 +264,7 @@ export const heroConfig: Record<Lang, HeroConfig> = {
       'Velloc está listo desde el primer inicio, con una experiencia de codificación con IA familiar y valores predeterminados sensatos.',
       'Empiece con una única clave de API. Personalice modelos, agentes, memoria y extensiones solo cuando su proyecto exija un mayor control.',
     ],
-    primaryCta: { text: 'Descargar para Windows', href: '/download/VellocSetup.exe' },
+    primaryCta: { text: 'Descargar para Windows', href: '/client-download/VellocSetup.exe' },
     secondaryCta: { text: 'GitHub', href: GITHUB_REPO_URL },
     versionTemplate: 'v{version} · SHA-256',
     copiedText: 'Copiado',
@@ -287,7 +287,7 @@ export const heroConfig: Record<Lang, HeroConfig> = {
       'Velloc est prêt dès le premier lancement, avec une expérience de codage IA familière et des réglages par défaut judicieux.',
       'Commencez avec une seule clé API. Personnalisez modèles, agents, mémoire et extensions uniquement lorsque votre projet exige plus de contrôle.',
     ],
-    primaryCta: { text: 'Télécharger pour Windows', href: '/download/VellocSetup.exe' },
+    primaryCta: { text: 'Télécharger pour Windows', href: '/client-download/VellocSetup.exe' },
     secondaryCta: { text: 'GitHub', href: GITHUB_REPO_URL },
     versionTemplate: 'v{version} · SHA-256',
     copiedText: 'Copié',
@@ -310,7 +310,7 @@ export const heroConfig: Record<Lang, HeroConfig> = {
       'Velloc ist ab dem ersten Start einsatzbereit, mit einer vertrauten KI-Coding-Erfahrung und sinnvollen Standardeinstellungen.',
       'Beginne mit einem einzigen API-Schlüssel. Passe Modelle, Agents, Speicher und Erweiterungen nur an, wenn dein Projekt mehr Kontrolle braucht.',
     ],
-    primaryCta: { text: 'Für Windows herunterladen', href: '/download/VellocSetup.exe' },
+    primaryCta: { text: 'Für Windows herunterladen', href: '/client-download/VellocSetup.exe' },
     secondaryCta: { text: 'GitHub', href: GITHUB_REPO_URL },
     versionTemplate: 'v{version} · SHA-256',
     copiedText: 'Kopiert',
@@ -333,7 +333,7 @@ export const heroConfig: Record<Lang, HeroConfig> = {
       'Velloc は最初の起動からすぐに使えます。慣れ親しんだ AI コーディング体験と、わかりやすい初期設定を備えています。',
       'まず API キーを 1 つ追加するだけ。モデル、エージェント、メモリ、拡張機能は、プロジェクトでもっと細かい制御が必要になったときにカスタマイズできます。',
     ],
-    primaryCta: { text: 'Windows 版をダウンロード', href: '/download/VellocSetup.exe' },
+    primaryCta: { text: 'Windows 版をダウンロード', href: '/client-download/VellocSetup.exe' },
     secondaryCta: { text: 'GitHub', href: GITHUB_REPO_URL },
     versionTemplate: 'v{version} · SHA-256',
     copiedText: 'コピーしました',
@@ -356,7 +356,7 @@ export const heroConfig: Record<Lang, HeroConfig> = {
       'Velloc는 처음 실행하는 순간부터 사용할 준비가 되어 있습니다. 익숙한 AI 코딩 경험과 합리적인 기본 설정을 제공합니다.',
       'API 키 하나로 시작하세요. 모델, 에이전트, 메모리, 확장 기능은 프로젝트에서 더 많은 제어가 필요할 때만 맞춤 설정하면 됩니다.',
     ],
-    primaryCta: { text: 'Windows용 다운로드', href: '/download/VellocSetup.exe' },
+    primaryCta: { text: 'Windows용 다운로드', href: '/client-download/VellocSetup.exe' },
     secondaryCta: { text: 'GitHub', href: GITHUB_REPO_URL },
     versionTemplate: 'v{version} · SHA-256',
     copiedText: '복사됨',
@@ -379,7 +379,7 @@ export const heroConfig: Record<Lang, HeroConfig> = {
       'Velloc প্রথম চালু থেকেই প্রস্তুত, পরিচিত AI কোডিং অভিজ্ঞতা এবং যুক্তিসঙ্গত ডিফল্ট সেটিংসসহ।',
       'একটি API কী দিয়ে শুরু করুন। আপনার প্রকল্পে আরও নিয়ন্ত্রণের প্রয়োজন হলে তবেই মডেল, এজেন্ট, মেমোরি এবং এক্সটেনশন কাস্টমাইজ করুন।',
     ],
-    primaryCta: { text: 'Windows-এর জন্য ডাউনলোড', href: '/download/VellocSetup.exe' },
+    primaryCta: { text: 'Windows-এর জন্য ডাউনলোড', href: '/client-download/VellocSetup.exe' },
     secondaryCta: { text: 'GitHub', href: GITHUB_REPO_URL },
     versionTemplate: 'v{version} · SHA-256',
     copiedText: 'কপি হয়েছে',
@@ -402,7 +402,7 @@ export const heroConfig: Record<Lang, HeroConfig> = {
       'Velloc पहले लॉन्च से ही तैयार है, परिचित AI कोडिंग अनुभव और समझदार डिफ़ॉल्ट सेटिंग्स के साथ।',
       'सिर्फ़ एक API कुंजी से शुरू करें। मॉडल, एजेंट, मेमोरी और एक्सटेंशन तभी कस्टमाइज़ करें जब आपके प्रोजेक्ट को अधिक नियंत्रण की ज़रूरत हो।',
     ],
-    primaryCta: { text: 'Windows के लिए डाउनलोड करें', href: '/download/VellocSetup.exe' },
+    primaryCta: { text: 'Windows के लिए डाउनलोड करें', href: '/client-download/VellocSetup.exe' },
     secondaryCta: { text: 'GitHub', href: GITHUB_REPO_URL },
     versionTemplate: 'v{version} · SHA-256',
     copiedText: 'कॉपी हो गया',
@@ -425,7 +425,7 @@ export const heroConfig: Record<Lang, HeroConfig> = {
       'O Velloc está pronto desde o primeiro início, com uma experiência de codificação com IA familiar e configurações padrão sensatas.',
       'Comece com uma única chave de API. Personalize modelos, agentes, memória e extensões apenas quando o seu projeto exigir mais controle.',
     ],
-    primaryCta: { text: 'Baixar para Windows', href: '/download/VellocSetup.exe' },
+    primaryCta: { text: 'Baixar para Windows', href: '/client-download/VellocSetup.exe' },
     secondaryCta: { text: 'GitHub', href: GITHUB_REPO_URL },
     versionTemplate: 'v{version} · SHA-256',
     copiedText: 'Copiado',
@@ -448,7 +448,7 @@ export const heroConfig: Record<Lang, HeroConfig> = {
       'Velloc готов к работе с первого запуска: привычный опыт ИИ-кодирования и разумные настройки по умолчанию.',
       'Начните с одного API-ключа. Настраивайте модели, агентов, память и расширения только тогда, когда ваш проект требует большего контроля.',
     ],
-    primaryCta: { text: 'Скачать для Windows', href: '/download/VellocSetup.exe' },
+    primaryCta: { text: 'Скачать для Windows', href: '/client-download/VellocSetup.exe' },
     secondaryCta: { text: 'GitHub', href: GITHUB_REPO_URL },
     versionTemplate: 'v{version} · SHA-256',
     copiedText: 'Скопировано',
@@ -500,7 +500,7 @@ export const featuresConfig: Record<Lang, FeaturesConfig> = {
         detailTitle: 'Start with the defaults',
         detail:
           'Open a project and begin coding immediately. Advanced configuration stays out of the way until you need it.',
-        learnMore: '/download/VellocSetup.exe',
+        learnMore: '/client-download/VellocSetup.exe',
       },
       {
         id: 'choose-model',
@@ -561,7 +561,7 @@ export const featuresConfig: Record<Lang, FeaturesConfig> = {
         description: '打开项目，即刻开始编程。',
         detailTitle: '从默认配置开始',
         detail: '打开项目，即刻开始编程。无需预先设置，高级功能需要时再开启。',
-        learnMore: '/download/VellocSetup.exe',
+        learnMore: '/client-download/VellocSetup.exe',
       },
       {
         id: 'choose-model',
@@ -617,7 +617,7 @@ export const featuresConfig: Record<Lang, FeaturesConfig> = {
         description: 'Abra un proyecto y comience a trabajar de inmediato.',
         detailTitle: 'Empiece con los valores predeterminados',
         detail: 'Abra un proyecto y comience a programar de inmediato. La configuración avanzada se mantiene oculta hasta que la necesite.',
-        learnMore: '/download/VellocSetup.exe',
+        learnMore: '/client-download/VellocSetup.exe',
       },
       {
         id: 'choose-model',
@@ -673,7 +673,7 @@ export const featuresConfig: Record<Lang, FeaturesConfig> = {
         description: 'Ouvrez un projet et travaillez immédiatement.',
         detailTitle: 'Commencez avec les réglages par défaut',
         detail: 'Ouvrez un projet et commencez à coder immédiatement. La configuration avancée reste discrète jusqu’à ce que vous en ayez besoin.',
-        learnMore: '/download/VellocSetup.exe',
+        learnMore: '/client-download/VellocSetup.exe',
       },
       {
         id: 'choose-model',
@@ -729,7 +729,7 @@ export const featuresConfig: Record<Lang, FeaturesConfig> = {
         description: 'Öffne ein Projekt und arbeite sofort los.',
         detailTitle: 'Mit den Standardeinstellungen starten',
         detail: 'Öffne ein Projekt und beginne sofort mit dem Coding. Erweiterte Konfiguration bleibt im Hintergrund, bis du sie brauchst.',
-        learnMore: '/download/VellocSetup.exe',
+        learnMore: '/client-download/VellocSetup.exe',
       },
       {
         id: 'choose-model',
@@ -784,7 +784,7 @@ export const featuresConfig: Record<Lang, FeaturesConfig> = {
         description: 'プロジェクトを開いて、すぐに作業を始められます。',
         detailTitle: '初期設定のまま始める',
         detail: 'プロジェクトを開いて、すぐにコーディングを開始。高度な設定は必要なときまで邪魔になりません。',
-        learnMore: '/download/VellocSetup.exe',
+        learnMore: '/client-download/VellocSetup.exe',
       },
       {
         id: 'choose-model',
@@ -839,7 +839,7 @@ export const featuresConfig: Record<Lang, FeaturesConfig> = {
         description: '프로젝트를 열고 바로 작업을 시작하세요.',
         detailTitle: '기본 설정으로 시작',
         detail: '프로젝트를 열고 바로 코딩을 시작하세요. 고급 구성은 필요할 때까지 방해하지 않습니다.',
-        learnMore: '/download/VellocSetup.exe',
+        learnMore: '/client-download/VellocSetup.exe',
       },
       {
         id: 'choose-model',
@@ -894,7 +894,7 @@ export const featuresConfig: Record<Lang, FeaturesConfig> = {
         description: 'একটি প্রকল্প খুলে সঙ্গে সঙ্গে কাজ শুরু করুন।',
         detailTitle: 'ডিফল্ট সেটিংস দিয়ে শুরু',
         detail: 'একটি প্রকল্প খুলে সঙ্গে সঙ্গে কোডিং শুরু করুন। উন্নত কনফিগারেশন আপনার প্রয়োজন না হওয়া পর্যন্ত আড়ালে থাকে।',
-        learnMore: '/download/VellocSetup.exe',
+        learnMore: '/client-download/VellocSetup.exe',
       },
       {
         id: 'choose-model',
@@ -949,7 +949,7 @@ export const featuresConfig: Record<Lang, FeaturesConfig> = {
         description: 'प्रोजेक्ट खोलें और तुरंत काम शुरू करें।',
         detailTitle: 'डिफ़ॉल्ट सेटिंग्स से शुरू करें',
         detail: 'प्रोजेक्ट खोलें और तुरंत कोडिंग शुरू करें। उन्नत कॉन्फ़िगरेशन तब तक रास्ते से हटकर रहता है जब तक आपको ज़रूरत न पड़े।',
-        learnMore: '/download/VellocSetup.exe',
+        learnMore: '/client-download/VellocSetup.exe',
       },
       {
         id: 'choose-model',
@@ -1005,7 +1005,7 @@ export const featuresConfig: Record<Lang, FeaturesConfig> = {
         description: 'Abra um projeto e comece a trabalhar imediatamente.',
         detailTitle: 'Comece com as configurações padrão',
         detail: 'Abra um projeto e comece a codificar imediatamente. A configuração avançada fica fora do caminho até você precisar dela.',
-        learnMore: '/download/VellocSetup.exe',
+        learnMore: '/client-download/VellocSetup.exe',
       },
       {
         id: 'choose-model',
@@ -1061,7 +1061,7 @@ export const featuresConfig: Record<Lang, FeaturesConfig> = {
         description: 'Откройте проект и сразу приступайте к работе.',
         detailTitle: 'Начните с настроек по умолчанию',
         detail: 'Откройте проект и сразу приступайте к кодированию. Расширенная конфигурация не мешает, пока она не нужна.',
-        learnMore: '/download/VellocSetup.exe',
+        learnMore: '/client-download/VellocSetup.exe',
       },
       {
         id: 'choose-model',
@@ -1726,7 +1726,7 @@ export const footerConfig: Record<Lang, FooterConfig> = {
   en: {
     heading: 'Start simple. Build your way.',
     subtitle: 'Use Velloc out of the box, then customize only what your project needs.',
-    primaryCta: { text: 'Download Velloc Code', href: '/download/VellocSetup.exe' },
+    primaryCta: { text: 'Download Velloc Code', href: '/client-download/VellocSetup.exe' },
     columns: [
       {
         title: 'Product',
@@ -1734,7 +1734,7 @@ export const footerConfig: Record<Lang, FooterConfig> = {
           { label: 'Features', href: '#features' },
           { label: 'Models', href: '#models' },
           { label: 'Extensions', href: '#marketplace' },
-          { label: 'Download', href: '/download/VellocSetup.exe' },
+          { label: 'Download', href: '/client-download/VellocSetup.exe' },
         ],
       },
       {
@@ -1757,7 +1757,7 @@ export const footerConfig: Record<Lang, FooterConfig> = {
   zh: {
     heading: '轻松上手，自由构建。',
     subtitle: 'Velloc 开箱即用，也可根据项目需要逐步定制。',
-    primaryCta: { text: '下载 Velloc Code', href: '/download/VellocSetup.exe' },
+    primaryCta: { text: '下载 Velloc Code', href: '/client-download/VellocSetup.exe' },
     columns: [
       {
         title: '产品',
@@ -1765,7 +1765,7 @@ export const footerConfig: Record<Lang, FooterConfig> = {
           { label: '功能', href: '#features' },
           { label: '模型', href: '#models' },
           { label: '扩展', href: '#marketplace' },
-          { label: '下载', href: '/download/VellocSetup.exe' },
+          { label: '下载', href: '/client-download/VellocSetup.exe' },
         ],
       },
       {
@@ -1788,7 +1788,7 @@ export const footerConfig: Record<Lang, FooterConfig> = {
   es: {
     heading: 'Empiece con lo esencial. Construya a su manera.',
     subtitle: 'Use Velloc tal como viene y personalice solo lo que su proyecto necesite.',
-    primaryCta: { text: 'Descargar Velloc Code', href: '/download/VellocSetup.exe' },
+    primaryCta: { text: 'Descargar Velloc Code', href: '/client-download/VellocSetup.exe' },
     columns: [
       {
         title: 'Producto',
@@ -1796,7 +1796,7 @@ export const footerConfig: Record<Lang, FooterConfig> = {
           { label: 'Características', href: '#features' },
           { label: 'Modelos', href: '#models' },
           { label: 'Extensiones', href: '#marketplace' },
-          { label: 'Descargar', href: '/download/VellocSetup.exe' },
+          { label: 'Descargar', href: '/client-download/VellocSetup.exe' },
         ],
       },
       {
@@ -1819,7 +1819,7 @@ export const footerConfig: Record<Lang, FooterConfig> = {
   fr: {
     heading: 'Commencez simplement. Construisez à votre façon.',
     subtitle: 'Utilisez Velloc tel quel, puis personnalisez uniquement ce dont votre projet a besoin.',
-    primaryCta: { text: 'Télécharger Velloc Code', href: '/download/VellocSetup.exe' },
+    primaryCta: { text: 'Télécharger Velloc Code', href: '/client-download/VellocSetup.exe' },
     columns: [
       {
         title: 'Produit',
@@ -1827,7 +1827,7 @@ export const footerConfig: Record<Lang, FooterConfig> = {
           { label: 'Fonctionnalités', href: '#features' },
           { label: 'Modèles', href: '#models' },
           { label: 'Extensions', href: '#marketplace' },
-          { label: 'Télécharger', href: '/download/VellocSetup.exe' },
+          { label: 'Télécharger', href: '/client-download/VellocSetup.exe' },
         ],
       },
       {
@@ -1850,7 +1850,7 @@ export const footerConfig: Record<Lang, FooterConfig> = {
   de: {
     heading: 'Einfach starten. Auf deine Art bauen.',
     subtitle: 'Nutze Velloc direkt nach der Installation und passe nur an, was dein Projekt braucht.',
-    primaryCta: { text: 'Velloc Code herunterladen', href: '/download/VellocSetup.exe' },
+    primaryCta: { text: 'Velloc Code herunterladen', href: '/client-download/VellocSetup.exe' },
     columns: [
       {
         title: 'Produkt',
@@ -1858,7 +1858,7 @@ export const footerConfig: Record<Lang, FooterConfig> = {
           { label: 'Funktionen', href: '#features' },
           { label: 'Modelle', href: '#models' },
           { label: 'Erweiterungen', href: '#marketplace' },
-          { label: 'Herunterladen', href: '/download/VellocSetup.exe' },
+          { label: 'Herunterladen', href: '/client-download/VellocSetup.exe' },
         ],
       },
       {
@@ -1881,7 +1881,7 @@ export const footerConfig: Record<Lang, FooterConfig> = {
   ja: {
     heading: 'シンプルに始めて、自由に構築。',
     subtitle: 'Velloc をそのまま使って、プロジェクトに必要なものだけカスタマイズしましょう。',
-    primaryCta: { text: 'Velloc Code をダウンロード', href: '/download/VellocSetup.exe' },
+    primaryCta: { text: 'Velloc Code をダウンロード', href: '/client-download/VellocSetup.exe' },
     columns: [
       {
         title: '製品',
@@ -1889,7 +1889,7 @@ export const footerConfig: Record<Lang, FooterConfig> = {
           { label: '機能', href: '#features' },
           { label: 'モデル', href: '#models' },
           { label: '拡張機能', href: '#marketplace' },
-          { label: 'ダウンロード', href: '/download/VellocSetup.exe' },
+          { label: 'ダウンロード', href: '/client-download/VellocSetup.exe' },
         ],
       },
       {
@@ -1912,7 +1912,7 @@ export const footerConfig: Record<Lang, FooterConfig> = {
   ko: {
     heading: '간단하게 시작하고, 자신만의 방식으로 구축하세요.',
     subtitle: 'Velloc를 설치 즉시 사용하고, 프로젝트에 필요한 부분만 맞춤 설정하세요.',
-    primaryCta: { text: 'Velloc Code 다운로드', href: '/download/VellocSetup.exe' },
+    primaryCta: { text: 'Velloc Code 다운로드', href: '/client-download/VellocSetup.exe' },
     columns: [
       {
         title: '제품',
@@ -1920,7 +1920,7 @@ export const footerConfig: Record<Lang, FooterConfig> = {
           { label: '기능', href: '#features' },
           { label: '모델', href: '#models' },
           { label: '확장 기능', href: '#marketplace' },
-          { label: '다운로드', href: '/download/VellocSetup.exe' },
+          { label: '다운로드', href: '/client-download/VellocSetup.exe' },
         ],
       },
       {
@@ -1943,7 +1943,7 @@ export const footerConfig: Record<Lang, FooterConfig> = {
   bn: {
     heading: 'সহজে শুরু করুন। আপনার মতো করে গড়ুন।',
     subtitle: 'Velloc সরাসরি ব্যবহার করুন, তারপর আপনার প্রকল্পের প্রয়োজন অনুযায়ী কাস্টমাইজ করুন।',
-    primaryCta: { text: 'Velloc Code ডাউনলোড করুন', href: '/download/VellocSetup.exe' },
+    primaryCta: { text: 'Velloc Code ডাউনলোড করুন', href: '/client-download/VellocSetup.exe' },
     columns: [
       {
         title: 'পণ্য',
@@ -1951,7 +1951,7 @@ export const footerConfig: Record<Lang, FooterConfig> = {
           { label: 'বৈশিষ্ট্য', href: '#features' },
           { label: 'মডেল', href: '#models' },
           { label: 'এক্সটেনশন', href: '#marketplace' },
-          { label: 'ডাউনলোড', href: '/download/VellocSetup.exe' },
+          { label: 'ডাউনলোড', href: '/client-download/VellocSetup.exe' },
         ],
       },
       {
@@ -1974,7 +1974,7 @@ export const footerConfig: Record<Lang, FooterConfig> = {
   hi: {
     heading: 'सरलता से शुरू करें। अपने तरीके से बनाएँ।',
     subtitle: 'Velloc का उपयोग ऐसे ही करें, फिर केवल वही कस्टमाइज़ करें जो आपके प्रोजेक्ट को चाहिए।',
-    primaryCta: { text: 'Velloc Code डाउनलोड करें', href: '/download/VellocSetup.exe' },
+    primaryCta: { text: 'Velloc Code डाउनलोड करें', href: '/client-download/VellocSetup.exe' },
     columns: [
       {
         title: 'उत्पाद',
@@ -1982,7 +1982,7 @@ export const footerConfig: Record<Lang, FooterConfig> = {
           { label: 'विशेषताएँ', href: '#features' },
           { label: 'मॉडल', href: '#models' },
           { label: 'एक्सटेंशन', href: '#marketplace' },
-          { label: 'डाउनलोड', href: '/download/VellocSetup.exe' },
+          { label: 'डाउनलोड', href: '/client-download/VellocSetup.exe' },
         ],
       },
       {
@@ -2005,7 +2005,7 @@ export const footerConfig: Record<Lang, FooterConfig> = {
   pt: {
     heading: 'Comece simples. Construa do seu jeito.',
     subtitle: 'Use o Velloc pronto para uso e personalize apenas o que o seu projeto precisa.',
-    primaryCta: { text: 'Baixar Velloc Code', href: '/download/VellocSetup.exe' },
+    primaryCta: { text: 'Baixar Velloc Code', href: '/client-download/VellocSetup.exe' },
     columns: [
       {
         title: 'Produto',
@@ -2013,7 +2013,7 @@ export const footerConfig: Record<Lang, FooterConfig> = {
           { label: 'Recursos', href: '#features' },
           { label: 'Modelos', href: '#models' },
           { label: 'Extensões', href: '#marketplace' },
-          { label: 'Baixar', href: '/download/VellocSetup.exe' },
+          { label: 'Baixar', href: '/client-download/VellocSetup.exe' },
         ],
       },
       {
@@ -2036,7 +2036,7 @@ export const footerConfig: Record<Lang, FooterConfig> = {
   ru: {
     heading: 'Начните с простого. Стройте по-своему.',
     subtitle: 'Используйте Velloc сразу после установки, а затем настраивайте только то, что нужно вашему проекту.',
-    primaryCta: { text: 'Скачать Velloc Code', href: '/download/VellocSetup.exe' },
+    primaryCta: { text: 'Скачать Velloc Code', href: '/client-download/VellocSetup.exe' },
     columns: [
       {
         title: 'Продукт',
@@ -2044,7 +2044,7 @@ export const footerConfig: Record<Lang, FooterConfig> = {
           { label: 'Возможности', href: '#features' },
           { label: 'Модели', href: '#models' },
           { label: 'Расширения', href: '#marketplace' },
-          { label: 'Скачать', href: '/download/VellocSetup.exe' },
+          { label: 'Скачать', href: '/client-download/VellocSetup.exe' },
         ],
       },
       {
