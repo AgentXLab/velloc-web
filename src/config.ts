@@ -29,6 +29,8 @@ export const GITHUB_REPO_URL = 'https://github.com/VellocLabs/velloc-bootstrap';
 export const GITHUB_ORG_URL = 'https://github.com/VellocLabs';
 /** Site-relative beta installer path (same-origin, not a direct GitHub URL). */
 export const BETA_DOWNLOAD_URL = '/client-download/VellocSetup-beta.exe';
+/** Site-relative nightly installer path (same-origin, not a direct GitHub URL). */
+export const NIGHTLY_DOWNLOAD_URL = '/client-download/VellocSetup-nightly.exe';
 
 /** Interpolate `{name}` placeholders in a catalog value. */
 export function interpolate(template: string, vars: Record<string, string | number>): string {
@@ -206,6 +208,8 @@ export interface HeroConfig {
   copiedText: string;
   /** Subtle beta download link under the primary CTA. */
   betaCtaText: string;
+  /** Subtle nightly download link under the primary CTA. */
+  nightlyCtaText: string;
   taglineLines: string[];
   rightCard: HeroRightCard;
 }
@@ -223,6 +227,7 @@ export const heroConfig: Record<Lang, HeroConfig> = {
     versionTemplate: 'v{version} · SHA-256',
     copiedText: 'Copied',
     betaCtaText: 'Try the beta',
+    nightlyCtaText: 'Try the nightly',
     taglineLines: ['Simple by default.', 'Powerful by choice.'],
     rightCard: {
       title: 'Start in Minutes',
@@ -246,6 +251,7 @@ export const heroConfig: Record<Lang, HeroConfig> = {
     versionTemplate: 'v{version} · SHA-256',
     copiedText: '已复制',
     betaCtaText: '体验 Beta',
+    nightlyCtaText: '尝鲜版',
     taglineLines: ['简单，是默认体验。', '强大，由你按需开启。'],
     rightCard: {
       title: '快速上手',
@@ -269,6 +275,7 @@ export const heroConfig: Record<Lang, HeroConfig> = {
     versionTemplate: 'v{version} · SHA-256',
     copiedText: 'Copiado',
     betaCtaText: 'Probar la beta',
+    nightlyCtaText: 'Probar la nightly',
     taglineLines: ['Simple por defecto.', 'Potente si así lo elige.'],
     rightCard: {
       title: 'Empiece en minutos',
@@ -292,6 +299,7 @@ export const heroConfig: Record<Lang, HeroConfig> = {
     versionTemplate: 'v{version} · SHA-256',
     copiedText: 'Copié',
     betaCtaText: 'Essayer la bêta',
+    nightlyCtaText: 'Essayer la nightly',
     taglineLines: ['Simple par défaut.', 'Puissant si vous le choisissez.'],
     rightCard: {
       title: 'Commencez en quelques minutes',
@@ -315,6 +323,7 @@ export const heroConfig: Record<Lang, HeroConfig> = {
     versionTemplate: 'v{version} · SHA-256',
     copiedText: 'Kopiert',
     betaCtaText: 'Beta ausprobieren',
+    nightlyCtaText: 'Nightly ausprobieren',
     taglineLines: ['Standardmäßig einfach.', 'Stark, wenn du es willst.'],
     rightCard: {
       title: 'In Minuten starten',
@@ -338,6 +347,7 @@ export const heroConfig: Record<Lang, HeroConfig> = {
     versionTemplate: 'v{version} · SHA-256',
     copiedText: 'コピーしました',
     betaCtaText: 'ベータ版を試す',
+    nightlyCtaText: 'ナイトリリー版を試す',
     taglineLines: ['デフォルトでシンプル。', '選べばパワフル。'],
     rightCard: {
       title: '数分で開始',
@@ -361,6 +371,7 @@ export const heroConfig: Record<Lang, HeroConfig> = {
     versionTemplate: 'v{version} · SHA-256',
     copiedText: '복사됨',
     betaCtaText: '베타 사용해 보기',
+    nightlyCtaText: '나이틀리 사용해 보기',
     taglineLines: ['기본은 단순하게.', '선택하면 강력하게.'],
     rightCard: {
       title: '몇 분 만에 시작',
@@ -384,6 +395,7 @@ export const heroConfig: Record<Lang, HeroConfig> = {
     versionTemplate: 'v{version} · SHA-256',
     copiedText: 'কপি হয়েছে',
     betaCtaText: 'বিটা চেষ্টা করুন',
+    nightlyCtaText: 'নাইটলি চেষ্টা করুন',
     taglineLines: ['ডিফল্টে সহজ।', 'ইচ্ছায় শক্তিশালী।'],
     rightCard: {
       title: 'মিনিটেই শুরু',
@@ -407,6 +419,7 @@ export const heroConfig: Record<Lang, HeroConfig> = {
     versionTemplate: 'v{version} · SHA-256',
     copiedText: 'कॉपी हो गया',
     betaCtaText: 'बीटा आज़माएँ',
+    nightlyCtaText: 'नाइटली आज़माएँ',
     taglineLines: ['डिफ़ॉल्ट रूप से सरल।', 'चुनने पर शक्तिशाली।'],
     rightCard: {
       title: 'मिनटों में शुरू करें',
@@ -430,6 +443,7 @@ export const heroConfig: Record<Lang, HeroConfig> = {
     versionTemplate: 'v{version} · SHA-256',
     copiedText: 'Copiado',
     betaCtaText: 'Experimentar a beta',
+    nightlyCtaText: 'Experimentar a nightly',
     taglineLines: ['Simples por padrão.', 'Poderoso por escolha.'],
     rightCard: {
       title: 'Comece em minutos',
@@ -453,6 +467,7 @@ export const heroConfig: Record<Lang, HeroConfig> = {
     versionTemplate: 'v{version} · SHA-256',
     copiedText: 'Скопировано',
     betaCtaText: 'Попробовать бета-версию',
+    nightlyCtaText: 'Попробовать nightly-версию',
     taglineLines: ['Просто по умолчанию.', 'Мощно по вашему выбору.'],
     rightCard: {
       title: 'Начало за несколько минут',

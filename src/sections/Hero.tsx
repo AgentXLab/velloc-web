@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react';
 import { Download, Check, ChevronDown, Copy } from 'lucide-react';
 import AmberCascades from './AmberCascades';
 import Navigation from './Navigation';
-import { BETA_DOWNLOAD_URL, heroConfig as heroConfigs, interpolate } from '../config';
+import { BETA_DOWNLOAD_URL, NIGHTLY_DOWNLOAD_URL, heroConfig as heroConfigs, interpolate } from '../config';
 import { useLang } from '../i18n';
 
 // SHA-256 of one installer, read from the GitHub API (the only CORS-enabled
@@ -423,6 +423,39 @@ export default function Hero() {
                   }}
                 >
                   {heroConfig.betaCtaText}
+                </a>
+                <span
+                  aria-hidden="true"
+                  style={{ color: 'rgba(218, 218, 218, 0.3)', fontSize: 12 }}
+                >
+                  ·
+                </span>
+                <a
+                  href={NIGHTLY_DOWNLOAD_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  style={{
+                    flex: 1,
+                    fontFamily: "'Inter', sans-serif",
+                    fontWeight: 400,
+                    fontSize: 13,
+                    letterSpacing: '0.2px',
+                    color: 'rgba(230, 230, 230, 0.75)',
+                    textAlign: 'center',
+                    textDecoration: 'none',
+                    cursor: 'pointer',
+                    transition: 'color 0.3s ease',
+                  }}
+                  onMouseEnter={(e) => {
+                    e.currentTarget.style.color = '#ffffff';
+                    e.currentTarget.style.textDecoration = 'underline';
+                  }}
+                  onMouseLeave={(e) => {
+                    e.currentTarget.style.color = 'rgba(230, 230, 230, 0.75)';
+                    e.currentTarget.style.textDecoration = 'none';
+                  }}
+                >
+                  {heroConfig.nightlyCtaText}
                 </a>
                 <span
                   aria-hidden="true"
